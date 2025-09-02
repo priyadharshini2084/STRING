@@ -1,0 +1,66 @@
+class Main{
+    public static void main (String []args){
+        
+        String first = "javascript";
+        String second = "html";
+        String third = "javascript";
+        String fourth = "css";
+        
+        boolean result1 = first.equals(third);
+        System.out.println("String first and third are equal:" +result1);
+        
+         boolean result2= second.equals(third);
+        System.out.println("String second and third are equal:" +result2);                   #COMPARE TWO STRINGS
+        
+         boolean result3 = third.equals(fourth);
+        System.out.println("String third and fourth are equal:" +result3);
+        
+        
+        
+    }
+}
+
+OUTPUT:
+String first and third are equal:true
+String second and third are equal:false
+String third and fourth are equal:false
+                                                                      -----------------------------------------------------------------
+
+=== Code Execution Successful ===
+
+public class Main{
+    public static void main (String[]args){
+        String str = " A,B,C,D,E,F";
+        String reversed = new StringBuilder(str).reverse().toString();                   #REVERSING A STRING
+        
+        System.out.println("Original String:" +str);
+         System.out.println("Reversed  String:" +reversed);
+    }
+        
+    }
+
+OUTPUT:
+Original String: A,B,C,D,E,F
+Reversed  String:F,E,D,C,B,A 
+
+=== Code Execution Successful ===
+
+                                                               ---------------------------------------------------------------------------------------
+
+
+
+public class Main{
+    public static void main (String[]args){
+        
+        String str = "          java  programming     ";                             #TRIM A STRING
+        String trimmed = str.trim();
+        
+        System.out.println("Before trim: ["+str+"]");
+        System.out.println("After trim: ["+trimmed+"]");
+    }
+}
+OUTPUT:
+Before trim: [          java  programming     ]
+After trim: [java  programming]
+
+=== Code Execution Successful ===
